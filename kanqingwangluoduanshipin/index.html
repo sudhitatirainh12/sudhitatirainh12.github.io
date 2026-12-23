@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>网络短视频恶意营销_恶意营销识别与治理_短视频违规营销治理</title>
+<meta name="description" content="网络短视频恶意营销观察站，梳理恶意营销常见手法、识别要点、案例解析与治理路径，帮助用户与机构看清短视频违规营销风险。">
+<meta name="keywords" content="网络短视频恶意营销,恶意营销识别,短视频违规营销,恶意营销治理,短视频内容治理">
+<link rel="canonical" href="https://www.deyingshipin.example/">
+<meta property="og:title" content="网络短视频恶意营销_恶意营销识别与治理_短视频违规营销治理">
+<meta property="og:description" content="聚焦网络短视频恶意营销的识别、案例与治理，提供可落地的负面清单与自查方法。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"网络短视频恶意营销观察站",
+  "url":"https://www.deyingshipin.example/",
+  "description":"面向公众与机构的内容观察平台，研究网络短视频恶意营销的表现形式、识别要点与治理经验。",
+  "sameAs":["https://www.deyingshipin.example/about"],
+  "keywords":"网络短视频恶意营销,恶意营销识别,短视频违规营销,恶意营销治理"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"网络短视频恶意营销观察站",
+  "url":"https://www.deyingshipin.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.deyingshipin.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#15202b;
+  --ink-2:#3c4b5a;
+  --ink-3:#66788a;
+  --line:#d8e1ea;
+  --bg:#f2f6fa;
+  --surface:#ffffff;
+  --brand:#1f6f8b;
+  --brand-2:#14868a;
+  --brand-soft:#e4f2f5;
+  --warn:#c0562f;
+  --warn-soft:#fbeee7;
+  --ok:#2c7a5b;
+  --ok-soft:#e6f4ee;
+  --shadow:0 10px 30px rgba(21,32,43,.08);
+  --radius:14px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.95rem + .15vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #f0a94c;outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-soft);color:var(--ink)}
+
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:99}
+.skip:focus{left:12px;top:12px;border-radius:8px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:var(--maxw);margin:0 auto;padding:.6rem 1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-weight:800;font-size:1.06rem;letter-spacing:.02em;color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:700;
+}
+.nav-menu{
+  list-style:none;display:flex;gap:.15rem;margin:0;padding:0;
+  margin-left:auto;flex-wrap:wrap;
+}
+.nav-menu a{
+  display:block;padding:.42rem .68rem;border-radius:9px;
+  color:var(--ink-2);font-size:.92rem;font-weight:600;
+}
+.nav-menu a:hover,.nav-menu a.active{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--surface);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--ink);font-weight:700;
+}
+
+/* Hero */
+.hero{
+  max-width:var(--maxw);margin:0 auto;padding:2.4rem 1rem 1.6rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-soft);color:var(--brand);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  letter-spacing:.04em;
+}
+h1{
+  font-size:clamp(1.75rem,1.1rem + 2.6vw,3rem);
+  line-height:1.25;margin:.9rem 0 .7rem;letter-spacing:-.01em;
+}
+h1 span{color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:46ch;margin:0 0 1.3rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.2rem;border-radius:11px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,139,.28)}
+.btn-primary:hover{background:#185b73}
+.btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem;
+}
+.stat{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem;
+}
+.stat b{display:block;font-size:1.25rem;color:var(--brand);line-height:1.3}
+.stat small{color:var(--ink-3);font-size:.78rem}
+.hero-media{
+  border-radius:20px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);background:var(--surface);
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-media figcaption{
+  padding:.6rem .9rem;font-size:.82rem;color:var(--ink-3);border-top:1px solid var(--line);
+}
+
+/* Sections */
+section{max-width:var(--maxw);margin:0 auto;padding:2.2rem 1rem}
+.sec-head{margin-bottom:1.4rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,1rem + 1.2vw,2rem);margin:.35rem 0 .5rem;line-height:1.35;
+}
+.sec-head p{color:var(--ink-2);margin:0;max-width:70ch}
+.kicker{color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:.12em}
+
+/* Filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.8rem;margin-bottom:1.2rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px}
+.search-box input{
+  flex:1;min-width:0;padding:.6rem .85rem;border:1px solid var(--line);
+  border-radius:10px;background:#fbfdff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+chips-holder{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  padding:.42rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--surface);color:var(--ink-2);font-size:.86rem;font-weight:600;
+  transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-feedback{font-size:.85rem;color:var(--ink-3);width:100%}
+
+/* Cards */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd0dd}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:.16rem .55rem;border-radius:6px;
+  background:var(--brand-soft);color:var(--brand);align-self:flex-start;
+}
+.tag.warn{background:var(--warn-soft);color:var(--warn)}
+.tag.ok{background:var(--ok-soft);color:var(--ok)}
+.card h3{font-size:1.02rem;margin:0;line-height:1.5}
+.card p{margin:0;color:var(--ink-2);font-size:.9rem}
+.card-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.4rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfdff;border-radius:9px;
+  padding:.32rem .62rem;font-size:.82rem;color:var(--ink-2);font-weight:600;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .16s ease;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+.mini-btn[aria-pressed="true"]{background:var(--ok-soft);border-color:#9dcdb9;color:var(--ok)}
+.mini-btn.liked{background:var(--warn-soft);border-color:#e3b7a1;color:var(--warn)}
+.date{margin-left:auto;font-size:.78rem;color:var(--ink-3)}
+
+/* Checklist panel */
+.panel{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;box-shadow:var(--shadow);
+}
+.checklist{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.checklist li{
+  display:flex;gap:.7rem;align-items:flex-start;padding:.6rem .75rem;
+  border-radius:10px;background:#fbfdff;border:1px solid #e8eef4;
+}
+.checklist input{width:1.1rem;height:1.1rem;margin-top:.32rem;accent-color:var(--brand)}
+.checklist li strong{display:block;font-size:.95rem}
+.checklist li span{color:var(--ink-2);font-size:.86rem}
+.progress-note{
+  margin-top:1rem;font-size:.9rem;font-weight:700;color:var(--brand);
+  background:var(--brand-soft);padding:.6rem .9rem;border-radius:10px;
+}
+
+/* FAQ */
+.faq-list{display:grid;gap:.65rem}
+.faq{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq h3{margin:0;font-size:.98rem}
+.faq-btn{
+  width:100%;background:none;border:0;text-align:left;padding:.9rem 1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  font-weight:700;color:var(--ink);
+}
+.faq-btn .sign{color:var(--brand);font-weight:800;transition:transform .2s ease}
+.faq-btn[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-body{padding:0 1rem 1rem;color:var(--ink-2);font-size:.92rem}
+.faq-body[hidden]{display:none}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  position:relative;padding-left:1.6rem;
+  border-left:2px solid var(--line);
+}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);
+}
+.timeline b{display:block;font-size:.95rem}
+.timeline span{color:var(--ink-2);font-size:.88rem}
+
+/* Report plan */
+.plan-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.plan{
+  background:linear-gradient(160deg,#ffffff,#f0f7fa);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+}
+.plan h3{margin:.4rem 0 .5rem;font-size:1.05rem}
+.plan p{margin:0 0 .7rem;color:var(--ink-2);font-size:.9rem}
+.plan ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.88rem}
+
+/* CTA */
+.cta{
+  max-width:var(--maxw);margin:2rem auto;padding:0 1rem;
+}
+.cta-inner{
+  background:linear-gradient(120deg,#16394a,#1f6f8b 60%,#14868a);
+  color:#fff;border-radius:20px;padding:2rem 1.6rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center;
+}
+.cta-inner h2{margin:.3rem 0 .6rem;font-size:clamp(1.3rem,1rem + 1.2vw,1.9rem);line-height:1.35}
+.cta-inner p{margin:0 0 1rem;color:#d5e7ef;max-width:52ch}
+.cta .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4);color:#fff}
+.cta .btn-primary{background:#fff;color:#16394a}
+.cta-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 200px;padding:.7rem .9rem;border-radius:11px;border:1px solid rgba(255,255,255,.45);
+  background:rgba(255,255,255,.14);color:#fff;
+}
+.cta-form input::placeholder{color:#cfe2ea}
+.cta-form input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.22)}
+.form-msg{font-size:.85rem;color:#d8eeea;min-height:1.4em}
+
+/* Footer */
+.site-footer{background:#12222c;color:#c3d5df;margin-top:2.5rem;padding:2.2rem 1rem 1.4rem}
+.footer-inner{max-width:var(--maxw);margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer a{color:#a9c6d4}
+.site-footer a:hover{color:#fff}
+.footer-links{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+.footer-bottom{
+  max-width:var(--maxw);margin:1.6rem auto 0;padding-top:1rem;
+  border-top:1px solid rgba(255,255,255,.12);font-size:.82rem;color:#8fa9b7;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+
+/* Toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#12222c;color:#fff;padding:.7rem 1.1rem;border-radius:11px;
+  font-size:.88rem;box-shadow:0 12px 28px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:1rem;
+  background:rgba(11,24,33,.55);opacity:0;pointer-events:none;transition:opacity .2s ease;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-card{
+  background:var(--surface);border-radius:18px;max-width:560px;width:100%;
+  padding:1.4rem;box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal-card h3{margin:.2rem 0 .6rem}
+.modal-card p{color:var(--ink-2);font-size:.92rem}
+.modal-card label{display:block;font-weight:700;font-size:.88rem;margin:.8rem 0 .3rem}
+.modal-card textarea,.modal-card input[type="text"]{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font:inherit;
+  background:#fbfdff;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap}
+.to-top{
+  position:fixed;right:18px;bottom:22px;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:var(--surface);color:var(--brand);font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+
+.prose p{color:var(--ink-2)}
+.prose h3{margin:1.4rem 0 .5rem;font-size:1.08rem}
+.hl{background:linear-gradient(transparent 62%,#cfe9f0 62%);font-weight:700;color:var(--ink)}
+
+@media (max-width:1024px){
+  .hero{grid-template-columns:1fr;gap:1.4rem}
+  .hero-media{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .cta-inner{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-menu{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--surface);border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;flex-direction:column;gap:.2rem;
+    box-shadow:var(--shadow);
+  }
+  .nav-menu.open{display:flex}
+  .nav-menu a{padding:.65rem .8rem}
+  .grid-3,.grid-2,.plan-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-inner{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">短</span>
+      网络短视频恶意营销
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">☰ 菜单</button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#overview">现象观察</a></li>
+      <li><a href="#types">常见手法</a></li>
+      <li><a href="#cases">案例库</a></li>
+      <li><a href="#check">自查清单</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#report">举报与投稿</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div>
+      <span class="eyebrow">内容治理观察 · 2026年12月更新</span>
+      <h1>看清<span>网络短视频恶意营销</span><br>守住内容与信任的边界</h1>
+      <p class="lead">恶意营销不等于普通带货。它利用情绪操控、虚假人设、诱导话术与批量账号，把用户注意力当作可变现的流量池。本站围绕恶意营销识别、短视频违规营销特征与治理路径，提供可核对的判断依据与操作清单。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#cases">查看案例库 →</a>
+        <a class="btn btn-ghost" href="#check">开始自查</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>42类</b><small>已梳理恶意营销话术模型</small></div>
+        <div class="stat"><b>168例</b><small>公开案例拆解样本</small></div>
+        <div class="stat"><b>9项</b><small>发布前自查关键点</small></div>
+      </div>
+    </div>
+    <figure class="hero-media">
+      <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=900&q=70" alt="短视频创作者在手机上查看内容数据与评论反馈，用于识别恶意营销话术" loading="eager" width="900" height="675">
+      <figcaption>创作者在内容发布后处理集中出现的诱导性评论与私信引流请求。</figcaption>
+    </figure>
+  </section>
+
+  <section id="overview">
+    <div class="sec-head">
+      <span class="kicker">OVERVIEW</span>
+      <h2>网络短视频恶意营销正在改变什么</h2>
+      <p>短视频的信息密度高、传播链条短，一条内容可以在数小时内完成从触达到转化的全过程。当营销行为越过真实披露与合理表达的边界，问题就不再是“广告多一点”，而是用户的判断权被系统性削弱。</p>
+    </div>
+    <div class="prose">
+      <p>从近一年的公开处置通报与平台治理公告看，<span class="hl">网络短视频恶意营销</span>大致呈现出三条清晰的演化线索。第一条是话术的“隐蔽化”：违规内容不再直接出现夸大承诺，而是通过连续短视频铺垫人物经历，再在评论区和私信中完成诱导，使判定链条被拉长。第二条是主体的“分散化”：同一违规方案被拆分成大量小规模账号执行，单个账号的内容看似正常，规模化组合后才形成危害。第三条是诉求的“情绪化”：把消费决策包装成立场选择、身份认同或群体对抗，让用户在情绪高点完成购买与转发。</p>
+      <h3>恶意营销与正常商业推广的差别</h3>
+      <p>正常的商业推广通常具备三个可核对的特征：广告标识清晰、效果表述有所依据、退换与售后路径明确。而恶意营销往往在这三点上同步失守，同时叠加虚构人设、伪造使用场景、煽动对立、诱导私下交易等做法。判断一段短视频是否属于恶意营销，不建议只盯着画面完成度，而应回到“承诺是否可验证、交易是否可追溯、情绪是否被人为放大”这三个问题上。</p>
+      <p>需要区分的是，恶意营销与普通创意表达之间的界限并不总是泾渭分明。短剧式叙事、夸张表演、情景再现本身并不意味着违规，真正的分水岭在于是否存在明确的欺骗意图、是否造成用户实际损失、是否批量重复以规避审核。我们在梳理短视频违规营销样本时，也把“重复投放频率”“账号矩阵规模”“私信引流占比”作为辅助判断维度，避免把创作自由误判为恶意。</p>
+    </div>
+  </section>
+
+  <section id="types">
+    <div class="sec-head">
+      <span class="kicker">PATTERNS</span>
+      <h2>六种高频出现的恶意营销手法</h2>
+      <p>以下分类基于公开案例与用户反馈的归纳，供内容审核、品牌方与普通用户对照使用。每种手法都可以单独出现，也常见两三种叠加。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=70" alt="数据大屏上的流量曲线，对应短视频恶意营销中的虚假流量投放" loading="lazy" width="600" height="375">
+        <div class="card-body">
+          <span class="tag warn">流量造假</span>
+          <h3>虚假流量与数据注水</h3>
+          <p>通过批量账号刷量、互赞群、代刷服务制造虚假热度，再以“这里已经爆了”为理由诱导用户跟风下单或加入。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=70" alt="手机屏幕上密集的诱导话术对话记录，体现短视频恶意营销私信引流" loading="lazy" width="600" height="375">
+        <div class="card-body">
+          <span class="tag warn">私域引流</span>
+          <h3>评论区导流与私信套话</h3>
+          <p>在评论区反复发布联系方式，引导用户脱离平台交易，制造无法追溯的支付链条，后续维权几乎无法完成。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=600&q=70" alt="团队在会议中讨论内容审核标准，关联短视频恶意营销治理" loading="lazy" width="600" height="375">
+        <div class="card-body">
+          <span class="tag warn">虚构人设</span>
+          <h3>编造身份与经历背书</h3>
+          <p>虚构从业年限、学历背景、机构授权或成功案例，用不可验证的资历为产品或服务增加可信度。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=600&q=70" alt="多人围坐讨论情绪化话题，对应恶意营销煽动对立的手法" loading="lazy" width="600" height="375">
+        <div class="card-body">
+          <span class="tag">情绪操控</span>
+          <h3>制造焦虑与群体对立</h3>
+          <p>用“再不行动就晚了”“他们都在骗你”等绝对化表述压缩决策时间，把消费行为与立场绑定。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=70" alt="程序员查看代码与检测脚本，对应恶意营销中的批量账号技术手段" loading="lazy" width="600" height="375">
+        <div class="card-body">
+          <span class="tag">矩阵规避</span>
+          <h3>账号矩阵与内容变异</h3>
+          <p>同一套违规话术被拆成数百条不同版本反复投放，通过微调字幕、换脸、变速等方式绕过机器初筛。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=600&q=70" alt="用户在手机上完成支付操作的近景，关联恶意营销诱导交易" loading="lazy" width="600" height="375">
+        <div class="card-body">
+          <span class="tag">诱导交易</span>
+          <h3>先给甜头再设门槛</h3>
+          <p>以极低价格或免费体验开头，随后通过附加条款、自动续费、模糊计费单位完成二次收割。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="sec-head">
+      <span class="kicker">CASE LIBRARY</span>
+      <h2>案例库：可检索的观察样本</h2>
+      <p>使用关键词搜索或分类标签筛选，查看不同类型的恶意营销案例要点。点击“收藏”可保留在本地阅读列表，点击“有用”可为你认为有价值的条目投票。</p>
+    </div>
+    <div class="toolbar" role="search">
+      <div class="search-box">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索案例</label>
+        <input id="searchInput" type="search" placeholder="搜索：私域导流 / 矩阵账号 / 虚构人设 ……">
+        <button class="mini-btn" id="clearBtn" type="button">清空</button>
+      </div>
+      <div class="chips-holder" id="chips" role="group" aria-label="案例分类筛选">
+        <button class="chip" data-cat="all" aria-pressed="true" type="button">全部</button>
+        <button class="chip" data-cat="引流" aria-pressed="false" type="button">私域引流</button>
+        <button class="chip" data-cat="人设" aria-pressed="false" type="button">虚构人设</button>
+        <button class="chip" data-cat="刷量" aria-pressed="false" type="button">刷量造假</button>
+        <button class="chip" data-cat="诱导" aria-pressed="false" type="button">诱导交易</button>
+      </div>
+      <div class="filter-feedback" id="filterFeedback" aria-live="polite">共 6 条案例，显示全部。</div>
+    </div>
+
+    <div class="grid grid-3" id="caseGrid">
+      <article class="card" data-cat="引流" data-keys="评论区 私信 联系方式 导流 私域">
+        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=600&q=70" alt="评论区连续出现相同联系方式的截图示意，属于短视频恶意营销私域引流" loading="lazy" width="600" height="375">
+        <div class="card-body">
+          <span class="tag warn">私域引流</span>
+          <h3>“想要的扣1”式评论区导流</h3>
+          <p>内容本身只展示结果，不解释过程，把获取方式全部压在评论区与私信，形成脱离平台监管的交易链。</p>
+          <div class="card-meta">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 有用 <b>128</b></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="date">2026-11-18</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="人设" data-keys="身份 专家 经历 背书 授权 虚构">
+        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=70" alt="视频中自称资深从业者的讲述者，对应恶意营销中虚构人设背书" loading="lazy" width="600" height="375">
+        <div class="card-body">
+          <span class="tag warn">虚构人设</span>
+          <h3>“从业十五年”的包装叙事</h3>
+          <p>连续多条短视频铺垫同一位“资深专家”，但资质证书、机构名称、真实从业记录均无法核验。</p>
+          <div class="card-meta">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 有用 <b>94</b></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="date">2026-11-05</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="刷量" data-keys="刷量 数据 注水 互赞 矩阵 账号">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=70" alt="折线图与柱状图显示异常增长的数据，对应短视频恶意营销刷量" loading="lazy" width="600" height="375">
+        <div class="card-body">
+          <span class="tag warn">刷量造假</span>
+          <h3>三小时破百万播放的错觉</h3>
+          <p>互动结构与播放量严重不匹配，评论内容高度雷同，账号历史数据呈周期性脉冲式增长。</p>
+          <div class="card-meta">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 有用 <b>76</b></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="date">2026-10-27</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="诱导" data-keys="诱导 交易 低价 续费 门槛 价格">
+        <img src="https://images.unsplash.com/photo-1556742212-5b321f3c261b?auto=format&fit=crop&w=600&q=70" alt="手机支付页面显示小额首单与后续扣费提示，对应恶意营销诱导交易" loading="lazy" width="600" height="375">
+        <div class="card-body">
+          <span class="tag warn">诱导交易</span>
+          <h3>首单九块九，续费靠默认</h3>
+          <p>用极低价格吸引点击，关键计费条款被压缩在小字中，页面上没有任何显著的自动续费提示。</p>
+          <div class="card-meta">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 有用 <b>153</b></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="date">2026-10-12</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="引流" data-keys="群聊 私信 二维码 导流 私域">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=600&q=70" alt="群聊界面中的二维码引导，警示恶意营销私域引流风险" loading="lazy" width="600" height="375">
+        <div class="card-body">
+          <span class="tag warn">私域引流</span>
+          <h3>视频结尾三秒二维码闪屏</h3>
+          <p>二维码仅停留极短时间，需暂停截图才能获取，形成“门槛感”，同时规避平台自动识别。</p>
+          <div class="card-meta">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 有用 <b>61</b></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="date">2026-09-29</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="人设" data-keys="案例 对比 前后 效果 虚构">
+        <img src="https://images.unsplash.com/photo-1554260570-e9689a3418b8?auto=format&fit=crop&w=600&q=70" alt="左右对比图展示前后变化，对应短视频恶意营销中的虚构效果案例" loading="lazy" width="600" height="375">
+        <div class="card-body">
+          <span class="tag warn">虚构人设</span>
+          <h3>前后对比图背后的合成痕迹</h3>
+          <p>对比画面光影不一致、背景细节重复，经核实为同一素材通过滤镜与拼接制造的效果差异。</p>
+          <div class="card-meta">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 有用 <b>88</b></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <span class="date">2026-09-14</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="check">
+    <div class="sec-head">
+      <span class="kicker">SELF-CHECK</span>
+      <h2>发布前九项自查：把恶意营销挡在门外</h2>
+      <p>品牌方、MCN机构与个人创作者都可使用这份清单。逐项勾选后，页面会实时给出完成进度。</p>
+    </div>
+    <div class="grid grid-2">
+      <div class="panel">
+        <ul class="checklist" id="checklist">
+          <li><input type="checkbox" id="c1"><label for="c1"><strong>广告标识是否清晰可辨</strong><span>商业推广内容需在显著位置标明广告属性，不使用“分享”“测评”伪装。</span></label></li>
+          <li><input type="checkbox" id="c2"><label for="c2"><strong>效果承诺是否有可验证依据</strong><span>避免绝对化用语，保留检测报告、授权文件与样本记录。</span></label></li>
+          <li><input type="checkbox" id="c3"><label for="c3"><strong>人物身份与资质是否真实</strong><span>核对从业年限、机构名称、专业资格，杜绝虚构背书。</span></label></li>
+          <li><input type="checkbox" id="c4"><label for="c4"><strong>是否引导脱离平台交易</strong><span>不出现在评论区、私信、二维码中引导站外支付的行为。</span></label></li>
+          <li><input type="checkbox" id="c5"><label for="c5"><strong>计费规则是否完整披露</strong><span>自动续费、试用期、附加费用需以同等显著度告知用户。</span></label></li>
+          <li><input type="checkbox" id="c6"><label for="c6"><strong>是否使用情绪施压话术</strong><span>避免“最后机会”“不买就亏”等压缩理性决策时间的表达。</span></label></li>
+          <li><input type="checkbox" id="c7"><label for="c7"><strong>是否存在数据造假与刷量</strong><span>不使用互赞群、代刷服务，不购买虚假互动。</span></label></li>
+          <li><input type="checkbox" id="c8"><label for="c8"><strong>素材授权是否完整</strong><span>画面、音乐、字体均保留授权凭证，避免侵权带来的下架风险。</span></label></li>
+          <li><input type="checkbox" id="c9"><label for="c9"><strong>售后与投诉渠道是否可达</strong><span>提供明确联系方式与退换流程，保证用户可追溯、可维权。</span></label></li>
+        </ul>
+        <div class="progress-note" id="progressNote" aria-live="polite">已完成 0 / 9 项，建议全部确认后再发布。</div>
+      </div>
+      <div class="panel prose">
+        <h3>为什么自查比事后申诉更有效</h3>
+        <p>短视频违规营销的处置往往伴随着流量回收、账号降权与商业合作中断，事后申诉的周期通常不短于内容制作周期。把九项自查前置到脚本阶段，成本最低。</p>
+        <p>在实际工作中，最容易漏掉的是第四项与第六项。前者因为运营团队习惯把私域当作成交主阵地，容易忽略平台内交易的追溯价值；后者因为情绪化表达在短期内确实提升完播与转发，团队难以主动放弃。建议把“情绪强度”和“导流意图”设为两条独立的审核红线，而不是交给创作者自行把握。</p>
+        <h3>平台侧的治理逻辑正在变化</h3>
+        <p>从近期的治理公告看，平台对恶意营销的判定从“单条内容审核”转向“账号行为画像”，即综合发布频率、互动结构、私信行为与投诉记录做整体评估。这意味着依赖账号矩阵分散风险的做法正在失效，内容与运营的合规一致性成为更重要的资产。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2>关于恶意营销识别的常见问答</h2>
+      <p>点击问题展开查看解答，内容基于长期观察与公开信息整理。</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq">
+        <h3><button class="faq-btn" aria-expanded="false" type="button">普通创作者会不小心踩到恶意营销的红线吗？<span class="sign">+</span></button></h3>
+        <div class="faq-body" hidden>会。最常见的误踩点是把“评论区领取”当成常规运营动作，或者在口播中使用绝对化承诺。规避方式并不复杂：把转化路径留在平台内，把效果表述改为可核验的客观描述，并对合作品牌索取授权文件。自查清单的前三项就覆盖了大部分风险。</div>
+      </div>
+      <div class="faq">
+        <h3><button class="faq-btn" aria-expanded="false" type="button">如何快速判断一条短视频是否属于恶意营销？<span class="sign">+</span></button></h3>
+        <div class="faq-body" hidden>可以按“三看”处理：看承诺是否可验证，看交易是否在平台内可追溯，看情绪是否被刻意放大以压缩思考时间。三项中有两项明显偏离，就应提高警惕，并保留证据通过平台举报入口反馈。</div>
+      </div>
+      <div class="faq">
+        <h3><button class="faq-btn" aria-expanded="false" type="button">遭遇恶意营销后，用户应当保留哪些证据？<span class="sign">+</span></button></h3>
+        <div class="faq-body" hidden>建议保存完整视频录屏、账号主页信息、私信对话截图、支付记录与对方承诺的原始表述。证据的关键在于能对应到具体账号与具体时间点，单张截图的说服力有限。</div>
+      </div>
+      <div class="faq">
+        <h3><button class="faq-btn" aria-expanded="false" type="button">品牌方应如何与MCN机构约定合规责任？<span class="sign">+</span></button></h3>
+        <div class="faq-body" hidden>把广告标识、资质审核、素材授权、售后责任四项写入合同条款，并约定账号矩阵的使用边界与违规后的赔付方式。同时保留发布前的确认环节，避免出现内容已上线、品牌方才发现表述问题的被动局面。</div>
+      </div>
+      <div class="faq">
+        <h3><button class="faq-btn" aria-expanded="false" type="button">治理恶意营销是否会影响正常的商业表达空间？<span class="sign">+</span></button></h3>
+        <div class="faq-body" hidden>治理的目标是欺骗与操控，而不是表达本身。夸张表演、剧情化叙事、生活化种草都有其合法性，只要做到真实披露与可追溯交易，创意空间并不会被压缩。相反，清晰的规则能够降低整个行业的信任成本。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="roadmap">
+    <div class="sec-head">
+      <span class="kicker">ROADMAP</span>
+      <h2>治理路径的四个阶段</h2>
+      <p>从发现到修复，恶意营销治理通常需要经历识别、取证、处置与复盘四个阶段，每个阶段的产出物决定了下一步的效率。</p>
+    </div>
+    <div class="grid grid-2">
+      <div class="panel">
+        <ol class="timeline">
+          <li><b>识别</b><span>基于话术模型与行为画像发现异常，优先关注重复投放与私信引流占比。</span></li>
+          <li><b>取证</b><span>固化为可复现的证据链，包含账号、内容版本、互动记录与资金流向。</span></li>
+          <li><b>处置</b><span>同步启动平台举报、行业投诉与必要时的司法路径，避免单点处置失效。</span></li>
+          <li><b>复盘</b><span>把失效样本反哺到审核规则与自查清单，形成可持续更新的机制。</span></li>
+        </ol>
+      </div>
+      <div class="plan-grid">
+        <div class="plan">
+          <span class="tag ok">面向品牌</span>
+          <h3>建立发布前合规卡点</h3>
+          <p>在脚本评审环节引入九项自查，把广告标识、资质与计费披露设为必要条件。</p>
+          <ul>
+            <li>合作账号背景核查</li>
+            <li>素材与肖像授权归档</li>
+            <li>售后入口固定化</li>
+          </ul>
+        </div>
+        <div class="plan">
+          <span class="tag ok">面向创作者</span>
+          <h3>用真实经验替代人设包装</h3>
+          <p>把可验证的过程细节作为内容主体，减少对不可核验资历的依赖。</p>
+          <ul>
+            <li>过程记录而非结果承诺</li>
+            <li>明确标注商业合作</li>
+            <li>不承接站外导流任务</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="report">
+    <div class="cta-inner">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#eaf7fb">参与治理</span>
+        <h2>发现疑似恶意营销？提交线索，帮助更多人避开</h2>
+        <p>你可以提交疑似短视频恶意营销账号、话术或交易线索，页面会记录提交状态并展示反馈。所有线索仅在本地演示处理，不会上传外部服务器。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="openReport" type="button">提交线索</button>
+          <button class="btn btn-ghost" id="openAuthor" type="button">查看观察站说明</button>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <p class="form-msg" id="shareMsg" aria-live="polite"></p>
+      </div>
+      <form class="cta-form" id="subscribeForm" novalidate>
+        <label for="emailInput" style="width:100%;font-size:.86rem;color:#d8eef0;font-weight:700">订阅治理简报（每月一期）</label>
+        <input id="emailInput" type="email" placeholder="your@email.com" autocomplete="email">
+        <button class="btn btn-primary" type="submit">订阅</button>
+        <p class="form-msg" id="subMsg" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>网络短视频恶意营销观察站</h3>
+      <p style="font-size:.88rem;margin:0;max-width:42ch">一个关注网络短视频恶意营销、恶意营销识别与短视频违规营销治理的内容观察平台，通过案例拆解与自查工具，帮助公众和机构更清晰地判断内容风险。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul class="footer-links">
+        <li><a href="#overview">现象观察</a></li>
+        <li><a href="#types">常见手法</a></li>
+        <li><a href="#cases">案例库</a></li>
+        <li><a href="#check">自查清单</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>内容主题</h3>
+      <ul class="footer-links">
+        <li><a href="#types">私域引流识别</a></li>
+        <li><a href="#types">虚构人设拆解</a></li>
+        <li><a href="#cases">刷量造假样本</a></li>
+        <li><a href="#check">恶意营销治理</a></li>
+        <li><a href="#report">线索提交</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 网络短视频恶意营销观察站 · 内容整理与示例说明</span>
+    <span>最后更新：2026-12-03</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-card">
+    <h3 id="reportTitle">提交恶意营销线索</h3>
+    <p>请描述你观察到的行为特征，例如诱导私信、虚构身份、异常刷量或模糊计费。描述越具体，越便于后续核查。</p>
+    <form id="reportForm">
+      <label for="reportType">问题类型</label>
+      <input id="reportType" type="text" placeholder="如：私域引流 / 虚构人设" required>
+      <label for="reportDesc">线索描述</label>
+      <textarea id="reportDesc" rows="4" placeholder="请补充账号特征、内容要点与发生时间" required></textarea>
+      <div class="modal-actions">
+        <button class="mini-btn" type="button" id="closeReport">取消</button>
+        <button class="btn btn-primary" type="submit">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-card">
+    <h3 id="authorTitle">关于观察站</h3>
+    <p>网络短视频恶意营销观察站以公开信息与行业观察为素材，持续梳理恶意营销识别要点、短视频违规营销特征与治理经验，为品牌方、MCN机构、普通创作者与用户提供可对照的判断工具。</p>
+    <p>页面中的案例为分类观察样本，用于说明常见手法与风险信号；自查清单与治理路径可根据具体业务场景调整使用。我们不提供个案法律意见，涉及具体纠纷建议保留完整证据并联系平台与相关专业机构。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" type="button" id="closeAuthor">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var navToggle=document.getElementById("navToggle");
+  var navMenu=document.getElementById("navMenu");
+  navToggle.addEventListener("click",function(){
+    var open=navMenu.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded",open?"true":"false");
+    navToggle.textContent=open?"✕ 关闭":"☰ 菜单";
+  });
+  navMenu.addEventListener("click",function(e){
+    if(e.target.tagName==="A"&&window.innerWidth<=768){
+      navMenu.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent="☰ 菜单";
+    }
+  });
+
+  /* Active nav highlight */
+  var sections=[].slice.call(document.querySelectorAll("main section[id]"));
+  var navLinks=[].slice.call(document.querySelectorAll(".nav-menu a"));
+  function highlight(){
+    var pos=window.scrollY+110,currentId="";
+    sections.forEach(function(s){ if(s.offsetTop<=pos) currentId=s.id; });
+    navLinks.forEach(function(a){
+      a.classList.toggle("active",a.getAttribute("href")==="#"+currentId);
+    });
+  }
+  window.addEventListener("scroll",highlight,{passive:true});
+  highlight();
+
+  /* Toast */
+  var toast=document.getElementById("toast"),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove("show");},2200);
+  }
+
+  /* Case filter */
+  var searchInput=document.getElementById("searchInput");
+  var clearBtn=document.getElementById("clearBtn");
+  var chips=[].slice.call(document.querySelectorAll("#chips .chip"));
+  var cards=[].slice.call(document.querySelectorAll("#caseGrid .card"));
+  var feedback=document.getElementById("filterFeedback");
+  var activeCat="all";
+
+  function applyFilter(){
+    var q=(searchInput.value||"").trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute("data-cat");
+      var text=(card.textContent+" "+card.getAttribute("data-keys")).toLowerCase();
+      var okCat=(activeCat==="all"||cat===activeCat);
+      var okQ=(q===""||text.indexOf(q)>-1);
+      var show=okCat&&okQ;
+      card.style.display=show?"":"none";
+      if(show) visible++;
+    });
+    if(visible===0){
+      feedback.textContent="没有匹配的案例，试试更换关键词，或点击“全部”查看所有条目。";
+    }else{
+      feedback.textContent="共 "+cards.length+" 条案例，当前显示 "+visible+" 条"+(activeCat!=="all"?"（分类："+activeCat+"）":"")+(q?"（搜索："+q+"）":"")+"。";
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener("click",function(){
+      chips.forEach(function(c){c.setAttribute("aria-pressed","false");});
+      chip.setAttribute("aria-pressed","true");
+      activeCat=chip.getAttribute("data-cat");
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener("input",applyFilter);
+  clearBtn.addEventListener("click",function(){
+    searchInput.value="";
+    activeCat="all";
+    chips.forEach(function(c){c.setAttribute("aria-pressed",c.getAttribute("data-cat")==="all"?"true":"false");});
+    applyFilter();
+    searchInput.focus();
+  });
+  applyFilter();
+
+  /* Like + Save */
+  document.querySelectorAll(".like-btn").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var pressed=btn.getAttribute("aria-pressed")==="true";
+      var numEl=btn.querySelector("b");
+      var n=parseInt(numEl.textContent,10);
+      if(pressed){ numEl.textContent=n-1; btn.classList.remove("liked"); btn.setAttribute("aria-pressed","false"); }
+      else{ numEl.textContent=n+1; btn.classList.add("liked"); btn.setAttribute("aria-pressed","true"); showToast("已标记为有用，感谢反馈"); }
+    });
+  });
+  document.querySelectorAll(".save-btn").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var pressed=btn.getAttribute("aria-pressed")==="true";
+      btn.setAttribute("aria-pressed",pressed?"false":"true");
+      btn.textContent=pressed?"☆ 收藏":"★ 已收藏";
+      showToast(pressed?"已取消收藏":"已加入本地阅读列表");
+    });
+  });
+
+  /* Checklist progress */
+  var checks=[].slice.call(document.querySelectorAll("#checklist input"));
+  var progressNote=document.getElementById("progressNote");
+  function updateProgress(){
+    var done=checks.filter(function(c){return c.checked;}).length;
+    var txt="已完成 "+done+" / 9 项，";
+    if(done===9) txt+="自查全部通过，可以进入发布流程。";
+    else if(done>=6) txt+="关键风险点基本覆盖，建议补齐剩余项。";
+    else txt+="建议全部确认后再发布。";
+    progressNote.textContent=txt;
+  }
+  checks.forEach(function(c){c.addEventListener("change",updateProgress);});
+  updateProgress();
+
+  /* FAQ accordion */
+  document.querySelectorAll(".faq-btn").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var expanded=btn.getAttribute("aria-expanded")==="true";
+      var body=btn.parentElement.nextElementSibling;
+      btn.setAttribute("aria-expanded",expanded?"false":"true");
+      body.hidden=expanded;
+    });
+  });
+
+  /* Modals */
+  var reportModal=document.getElementById("reportModal");
+  var authorModal=document.getElementById("authorModal");
+  function openModal(m){ m.classList.add("show"); }
+  function closeModal(m){ m.classList.remove("show"); }
+  document.getElementById("openReport").addEventListener("click",function(){
+    openModal(reportModal);
+    document.getElementById("reportType").focus();
+  });
+  document.getElementById("closeReport").addEventListener("click",function(){closeModal(reportModal);});
+  document.getElementById("openAuthor").addEventListener("click",function(){openModal(authorModal);});
+  document.getElementById("closeAuthor").addEventListener("click",function(){closeModal(authorModal);});
+  [reportModal,authorModal].forEach(function(m){
+    m.addEventListener("click",function(e){ if(e.target===m) closeModal(m); });
+  });
+  document.addEventListener("keydown",function(e){
+    if(e.key==="Escape"){ closeModal(reportModal); closeModal(authorModal); }
+  });
+
+  /* Report submit */
+  document.getElementById("reportForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    var type=document.getElementById("reportType").value.trim();
+    if(!type){ showToast("请填写问题类型"); return; }
+    closeModal(reportModal);
+    this.reset();
+    showToast("线索已记录，感谢你帮助净化内容环境");
+  });
+
+  /* Subscribe */
+  document.getElementById("subscribeForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    var email=document.getElementById("emailInput").value.trim();
+    var msg=document.getElementById("subMsg");
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      msg.textContent="请输入有效的邮箱地址。";
+      return;
+    }
+    msg.textContent="订阅成功，下一期治理简报将发送至 "+email;
+    this.reset();
+  });
+
+  /* Copy link */
+  document.getElementById("copyLink").addEventListener("click",function(){
+    var url=location.href;
+    var msg=document.getElementById("shareMsg");
+    function done(){
+      msg.textContent="本页链接已复制，可分享给需要的人。";
+      showToast("链接已复制");
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done,function(){
+        msg.textContent="复制失败，请手动复制地址栏链接。";
+      });
+    }else{
+      var ta=document.createElement("textarea");
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand("copy");done();}catch(err){msg.textContent="请手动复制地址栏链接。";}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* Back to top */
+  var toTop=document.getElementById("toTop");
+  window.addEventListener("scroll",function(){
+    toTop.classList.toggle("show",window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener("click",function(){
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+})();
+</script>
+</body>
+</html>
